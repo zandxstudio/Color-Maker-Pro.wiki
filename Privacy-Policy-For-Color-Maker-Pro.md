@@ -53,4 +53,4 @@ We may update this Privacy Policy from time to time. We will notify you of any c
 If you have questions about this Privacy Policy, please contact us at:
 zandxstudio@gmail.com
 
-This privacy policy is effective as of [Current Date] and will remain in effect except with respect to any changes in its provisions in the future.
+This privacy policy is effective as of 2024 Nov 29th and will remain in effect except with respect to any changes in its provisions in the future.
